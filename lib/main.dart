@@ -70,8 +70,7 @@ class MyHomePage extends StatelessWidget {
             // Member cards - Easy to customize
             _buildMemberCard('Member 1', Colors.purple),
             _buildMemberCard('Member 2', Colors.orange),
-            _buildMemberCard('Member 3', Colors.green),
-            _buildMemberCard('Member 4', Colors.red),
+
 
             const SizedBox(height: 30),
 
